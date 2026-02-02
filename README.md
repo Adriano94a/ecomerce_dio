@@ -37,20 +37,33 @@ A solução implementa um **MVP técnico de e-commerce**, demonstrando integraç
 
 ## 🧰 Tecnologias Utilizadas
 
+- **Python 3.x** — camada de lógica
+- **Streamlit** — frontend web
+- **SQLite** — banco de dados relacional local
+- **File System** — armazenamento de imagens
+- # **Git / GitHub** — versionamento
+
 * **Python 3.x** — camada de lógica
 * **Streamlit** — frontend web
 * **SQLite** — banco de dados relacional local
 * **File System** — armazenamento de imagens
 * **Git / GitHub** — versionamento
+  (Projeto e-commerce local simulando arquitetura Azure)
 
 ---
 
 ## ⚙️ Funcionalidades Implementadas
 
+- Cadastro de produtos
+- Upload de imagens de produtos
+- Persistência de dados em banco relacional
+- # Listagem de produtos cadastrados
+
 * Cadastro de produtos
 * Upload de imagens de produtos
 * Persistência de dados em banco relacional
 * Listagem de produtos cadastrados
+  (Projeto e-commerce local simulando arquitetura Azure)
 
 ---
 
@@ -111,8 +124,14 @@ Este projeto foi desenvolvido **sem utilização de recursos pagos da Azure**, v
 
 A arquitetura apresentada é **totalmente compatível com Azure**, sendo necessária apenas a substituição dos serviços locais por:
 
+<<<<<<< HEAD
+
+- Azure SQL Database
+- # Azure Blob Storage
+
 * Azure SQL Database
 * Azure Blob Storage
+  (Projeto e-commerce local simulando arquitetura Azure)
 
 Nenhuma refatoração estrutural seria necessária para migração.
 
@@ -120,11 +139,20 @@ Nenhuma refatoração estrutural seria necessária para migração.
 
 ## 🚀 Possíveis Evoluções (Roadmap)
 
+<<<<<<< HEAD
+
+- Autenticação de usuários
+- Deploy em Azure App Service
+- Integração real com Azure SQL
+- Integração real com Azure Blob Storage
+- # Infraestrutura como Código (Bicep / Terraform)
+
 * Autenticação de usuários
 * Deploy em Azure App Service
 * Integração real com Azure SQL
 * Integração real com Azure Blob Storage
 * Infraestrutura como Código (Bicep / Terraform)
+  (Projeto e-commerce local simulando arquitetura Azure)
 
 ---
 
@@ -139,4 +167,8 @@ Bootcamp DIO — Arquitetura Cloud com Azure
 ## 🧠 Nota Técnica
 
 A decisão de executar localmente demonstra **maturidade técnica**, controle de custos e entendimento de arquitetura cloud — habilidades essenciais para ambientes corporativos.
+<<<<<<< HEAD
 
+=======
+
+(Projeto e-commerce local simulando arquitetura Azure)
